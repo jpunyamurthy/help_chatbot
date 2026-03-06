@@ -1,0 +1,9 @@
+_pycache_/
+
+.streamlit/
+
+.ollama/
+
+models/
+
+myenv/
